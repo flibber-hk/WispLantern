@@ -1,0 +1,1084 @@
+0 ===== GameObject - Wisp Bounce Pod(Clone):
+  layer: 19
+  activeSelf: True
+  activeInHierarchy: True
+  isStatic: False
+  tag: Untagged
+  scene: Wisp_02
+  hideFlags: None
+  Components:
+    0 --- Transform [ID 0]:
+      position: (12.01, 26.05, 0.01)
+      localPosition: (12.01, 26.05, 0.01)
+      rotation: (0.00, 0.00, 0.00)
+      localRotation: (0.00, 0.00, 0.00)
+      localScale: (1.00, 1.00, 1.00)
+      childCount: 2
+    1 --- ChainPushReaction [ID 1]:
+      touchTime: 0.025
+      playerRangeEnable: 2
+      playerRangeEnableDelay: 0.5
+      OnTouchedLink:
+        m_PersistentCalls:
+          m_Calls: [empty List<PersistentCall>]
+    2 --- IdleForceAnimator:
+      idleSwingForceMagnitude: 3
+      torqueMagnitude: 0
+      idleSwingForceCurve:
+        keys:
+          0:
+            time: 0
+            value: -0.1478349
+            inTangent: 0
+            outTangent: 0
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+          1:
+            time: 0.9958761
+            value: 0.2520976
+            inTangent: 0
+            outTangent: 0
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+          2:
+            time: 2.834416
+            value: -0.3522965
+            inTangent: -0.03416091
+            outTangent: -0.03416091
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+          3:
+            time: 4.302695
+            value: 0.9893873
+            inTangent: 0.01173466
+            outTangent: 0.01173466
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+          4:
+            time: 5.577966
+            value: 0.01719925
+            inTangent: -0.1594052
+            outTangent: -0.1594052
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+          5:
+            time: 6.869502
+            value: 0.6496777
+            inTangent: -0.04808418
+            outTangent: -0.04808418
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+          6:
+            time: 8.046749
+            value: -0.982975
+            inTangent: -0.2688915
+            outTangent: -0.2688915
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+          7:
+            time: 9.920458
+            value: -0.1478349
+            inTangent: 0
+            outTangent: 0
+            inWeight: 0.3333333
+            outWeight: 0.3333333
+            weightedMode: None
+        length: 8
+        preWrapMode: Loop
+        postWrapMode: Loop
+      worldXTimeOffsetAmount: 1
+      useChildren: False
+      bodies:
+        0 [REF 2]: Rigidbody2D
+      disableCamShakeEventHandling: False
+      ignoreExistingCamEventReceiver: False
+      resetVelocityAfterSimulation: False
+      shakeReactionDiminishingReturn: False
+      SpeedMultiplier: 1
+      ExtraHorizontalSpeed: 0
+    3 --- SetZMin:
+      zMin: 0.0091235
+    4 --- VisibilityGroup:
+      setupMode: Full
+      renderers:
+        0 [REF 3]: MeshRenderer
+        1 [REF 4]: MeshRenderer
+      childObjects: [empty List<VisibilityEvent>]
+      parentMode: Manual
+  Children:
+    0 ===== GameObject - rope:
+      layer: 0
+      activeSelf: True
+      activeInHierarchy: True
+      isStatic: False
+      tag: Untagged
+      scene: Wisp_02
+      hideFlags: None
+      Components:
+        0 --- Transform:
+          position: (12.01, 26.69, 0.01)
+          localPosition: (0.00, 0.64, 0.00)
+          rotation: (0.00, 0.00, 0.00)
+          localRotation: (0.00, 0.00, 0.00)
+          localScale: (1.00, 1.00, 1.00)
+          childCount: 4
+        1 --- MeshRenderer [ID 3]:
+          additionalVertexStreams: [null]
+          enlightenVertexStream: [null]
+          subMeshStartIndex: 0
+          bounds: Center: (12.01, 30.35, 0.01), Extents: (0.13, 3.89, 0.00)
+          localBounds: Center: (0.00, 3.66, 0.00), Extents: (0.13, 3.89, 0.00)
+          enabled: True
+          isVisible: False
+          shadowCastingMode: On
+          receiveShadows: True
+          forceRenderingOff: False
+          staticShadowCaster: False
+          motionVectorGenerationMode: Object
+          lightProbeUsage: BlendProbes
+          reflectionProbeUsage: BlendProbes
+          renderingLayerMask: 1
+          rendererPriority: 0
+          rayTracingMode: DynamicTransform
+          rayTracingAccelerationStructureBuildFlags: PreferFastTrace
+          rayTracingAccelerationStructureBuildFlagsOverride: False
+          sortingLayerName: Default
+          sortingLayerID: 0
+          sortingOrder: 0
+          isLOD0: True
+          allowOcclusionWhenDynamic: True
+          isPartOfStaticBatch: False
+          worldToLocalMatrix:
+                1.000000	    0.000000	    0.000000	  -12.010000
+                0.000000	    1.000000	    0.000000	  -26.691000
+                0.000000	    0.000000	    1.000000	   -0.009224
+                0.000000	    0.000000	    0.000000	    1.000000
+          localToWorldMatrix:
+                1.000000	    0.000000	    0.000000	   12.010000
+                0.000000	    1.000000	    0.000000	   26.691000
+                0.000000	    0.000000	    1.000000	    0.009224
+                0.000000	    0.000000	    0.000000	    1.000000
+          lightProbeProxyVolumeOverride: [null]
+          probeAnchor: [null]
+          lightmapIndex: -1
+          realtimeLightmapIndex: -1
+          lightmapScaleOffset: (1.00, 1.00, 0.00, 0.00)
+          realtimeLightmapScaleOffset: (1.00, 1.00, 0.00, 0.00)
+          materials:
+            0 [ID 5]: Rosary String Twirl (Instance) [Material] [no auto-fields]
+          material [REF 5]: Rosary String Twirl (Instance) [Material] [no auto-fields]
+          sharedMaterial [REF 5]: Rosary String Twirl (Instance) [Material] [no auto-fields]
+          sharedMaterials:
+            0 [REF 5]: Rosary String Twirl (Instance) [Material] [no auto-fields]
+          LODGroup: [null]
+        2 --- MeshFilter:
+          sharedMesh: Spline_rope [Mesh] [no auto-fields]
+          mesh: Spline_rope Instance [Mesh] [no auto-fields]
+        3 --- AutoGenerateHangingRope:
+          template: [null Unity object] (LinearSpline)
+          pinnedControlPoint [REF 6]: Rigidbody2D
+          hangingControlPoint [REF 7]: Rigidbody2D
+          controlPointDistance: 2
+          subdivisions: 3
+          autoTextureTiling: 0
+          midPointTemplate: [null]
+          scaleColliderToMatch: [null]
+        4 --- VisibilityObject:
+          renderer [REF 3]: MeshRenderer
+          parentMode: Manual
+        5 --- HermiteSpline:
+          normaliseDistances: False
+          controlPoints:
+            0 [REF 8]: Pinned Joint [Transform]
+            1 [REF 9]: Control Point 1 [Transform]
+            2 [REF 10]: Control Point 2 [Transform]
+            3 [REF 11]: Attach Joint [Transform]
+          subdivisions: 3
+          width: 0.125
+          textureTiling: 1
+          uvMode: Vertical
+          textureTilingMethod: Auto
+          textureContinueFrom: [null]
+          textureOffset: 0
+          flipTextureU: False
+          flipTextureV: True
+          reverseDirection: True
+          useColorGradient: False
+          colorGradient: [null]
+          useWidthCurve: False
+          widthCurve:
+            keys:
+              0:
+                time: 0
+                value: 1
+                inTangent: 0
+                outTangent: 0
+                inWeight: 0
+                outWeight: 0
+                weightedMode: None
+              1:
+                time: 1
+                value: 1
+                inTangent: 0
+                outTangent: 0
+                inWeight: 0
+                outWeight: 0
+                weightedMode: None
+            length: 2
+            preWrapMode: ClampForever
+            postWrapMode: ClampForever
+          isStatic: False
+          fpsLimit: 0
+          updateAfter: [null]
+          preventCulling: False
+          tangentSource: ControlPoints
+          updateCondition: Rigidbodies
+          updateOrder: UpdateScheduleLateUpdateComplete
+      Children:
+        0 ===== GameObject - Pinned Joint:
+          layer: 19
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform [ID 8]:
+              position: (12.01, 34.24, 0.01)
+              localPosition: (0.00, 7.55, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (1.00, 1.00, 1.00)
+              childCount: 0
+            1 --- Rigidbody2D [ID 6]:
+              position: (12.01, 34.24)
+              rotation: 0
+              linearVelocity: (0.00, 0.00)
+              linearVelocityX: 0
+              linearVelocityY: 0
+              angularVelocity: 0
+              useAutoMass: False
+              mass: 1
+              sharedMaterial: [null]
+              centerOfMass: (0.00, 0.00)
+              worldCenterOfMass: (12.01, 34.24)
+              inertia: 0
+              linearDamping: 0
+              angularDamping: 0.05
+              gravityScale: 1
+              bodyType: Kinematic
+              useFullKinematicContacts: False
+              freezeRotation: False
+              constraints: None
+              simulated: True
+              interpolation: None
+              sleepMode: StartAwake
+              collisionDetectionMode: Discrete
+              attachedColliderCount: 0
+              totalForce: (0.00, 0.00)
+              totalTorque: 0
+              excludeLayers:
+                value: 0
+              includeLayers:
+                value: 0
+              localToWorldMatrix:
+                    1.000000	    0.000000	    0.000000	   12.010000
+                    0.000000	    1.000000	    0.000000	   34.241000
+                    0.000000	    0.000000	    1.000000	    0.000000
+                    0.000000	    0.000000	    0.000000	    1.000000
+            2 --- HingeJoint2D:
+              useMotor: False
+              useLimits: True
+              useConnectedAnchor: True
+              motor:
+                motorSpeed: 0
+                maxMotorTorque: 10000
+              limits:
+                min: -50
+                max: 50
+              limitState: Inactive
+              referenceAngle: 0
+              jointAngle: 0
+              jointSpeed: 0
+              anchor: (0.00, 0.00)
+              connectedAnchor: (0.00, 2.60)
+              autoConfigureConnectedAnchor: False
+              attachedRigidbody [REF 6]: Rigidbody2D
+              connectedBody [REF 12]: Rigidbody2D
+              enableCollision: False
+              breakForce: Infinity
+              breakTorque: Infinity
+              breakAction: Destroy
+              reactionForce: (0.00, 0.00)
+              reactionTorque: 0
+              enabled: True
+              isActiveAndEnabled: True
+            3 --- FixParentedJoints:
+              selfParent [REF 0]: Wisp Bounce Pod(Clone) [Transform]
+              kinematicBody [REF 6]: Rigidbody2D
+              existingTargetBody: [null]
+              delayBodyDynamicFrames: 0
+              isActive: True
+          Children: [empty]
+        1 ===== GameObject - Attach Joint:
+          layer: 30
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform [ID 11]:
+              position: (12.01, 26.46, 0.01)
+              localPosition: (0.00, -0.24, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (1.00, 1.00, 1.00)
+              childCount: 0
+            1 --- Rigidbody2D [ID 7]:
+              position: (12.01, 26.46)
+              rotation: 0
+              linearVelocity: (0.00, 0.00)
+              linearVelocityX: 0
+              linearVelocityY: 0
+              angularVelocity: 0
+              useAutoMass: False
+              mass: 1
+              sharedMaterial: [null]
+              centerOfMass: (0.00, 0.00)
+              worldCenterOfMass: (12.01, 26.46)
+              inertia: 1
+              linearDamping: 0.5
+              angularDamping: 1
+              gravityScale: 1
+              bodyType: Dynamic
+              useFullKinematicContacts: False
+              freezeRotation: False
+              constraints: None
+              simulated: True
+              interpolation: None
+              sleepMode: StartAsleep
+              collisionDetectionMode: Discrete
+              attachedColliderCount: 0
+              totalForce: (0.00, 0.00)
+              totalTorque: 0
+              excludeLayers:
+                value: 0
+              includeLayers:
+                value: 0
+              localToWorldMatrix:
+                    1.000000	    0.000000	    0.000000	   12.010000
+                    0.000000	    1.000000	    0.000000	   26.455000
+                    0.000000	    0.000000	    1.000000	    0.000000
+                    0.000000	    0.000000	    0.000000	    1.000000
+            2 --- HingeJoint2D:
+              useMotor: False
+              useLimits: True
+              useConnectedAnchor: True
+              motor:
+                motorSpeed: 0
+                maxMotorTorque: 10000
+              limits:
+                min: -10
+                max: 10
+              limitState: Inactive
+              referenceAngle: 0
+              jointAngle: 0
+              jointSpeed: 0
+              anchor: (0.00, 0.23)
+              connectedAnchor: (0.00, 0.64)
+              autoConfigureConnectedAnchor: True
+              attachedRigidbody [REF 7]: Rigidbody2D
+              connectedBody [REF 2]: Rigidbody2D
+              enableCollision: False
+              breakForce: Infinity
+              breakTorque: Infinity
+              breakAction: Destroy
+              reactionForce: (0.00, 0.00)
+              reactionTorque: 0
+              enabled: True
+              isActiveAndEnabled: True
+          Children: [empty]
+        2 ===== GameObject - Control Point 2:
+          layer: 0
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform [ID 10]:
+              position: (12.01, 29.05, 0.01)
+              localPosition: (0.00, 2.36, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (1.00, 1.00, 1.00)
+              childCount: 0
+            1 --- Rigidbody2D [ID 13]:
+              position: (12.01, 29.05)
+              rotation: 0
+              linearVelocity: (0.00, 0.00)
+              linearVelocityX: 0
+              linearVelocityY: 0
+              angularVelocity: 0
+              useAutoMass: False
+              mass: 1
+              sharedMaterial: [null]
+              centerOfMass: (0.00, 0.00)
+              worldCenterOfMass: (12.01, 29.05)
+              inertia: 1
+              linearDamping: 0.5
+              angularDamping: 1
+              gravityScale: 1
+              bodyType: Dynamic
+              useFullKinematicContacts: False
+              freezeRotation: False
+              constraints: None
+              simulated: True
+              interpolation: None
+              sleepMode: StartAsleep
+              collisionDetectionMode: Discrete
+              attachedColliderCount: 0
+              totalForce: (0.00, 0.00)
+              totalTorque: 0
+              excludeLayers:
+                value: 0
+              includeLayers:
+                value: 0
+              localToWorldMatrix:
+                    1.000000	    0.000000	    0.000000	   12.010000
+                    0.000000	    1.000000	    0.000000	   29.050330
+                    0.000000	    0.000000	    1.000000	    0.000000
+                    0.000000	    0.000000	    0.000000	    1.000000
+            2 --- HingeJoint2D:
+              useMotor: False
+              useLimits: True
+              useConnectedAnchor: True
+              motor:
+                motorSpeed: 0
+                maxMotorTorque: 10000
+              limits:
+                min: -50
+                max: 50
+              limitState: Inactive
+              referenceAngle: 0
+              jointAngle: 0
+              jointSpeed: 0
+              anchor: (0.00, 0.00)
+              connectedAnchor: (0.00, 2.60)
+              autoConfigureConnectedAnchor: False
+              attachedRigidbody [REF 13]: Rigidbody2D
+              connectedBody [REF 7]: Rigidbody2D
+              enableCollision: False
+              breakForce: Infinity
+              breakTorque: Infinity
+              breakAction: Destroy
+              reactionForce: (0.00, 0.00)
+              reactionTorque: 0
+              enabled: True
+              isActiveAndEnabled: True
+          Children: [empty]
+        3 ===== GameObject - Control Point 1:
+          layer: 0
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform [ID 9]:
+              position: (12.01, 31.65, 0.01)
+              localPosition: (0.00, 4.95, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (1.00, 1.00, 1.00)
+              childCount: 0
+            1 --- Rigidbody2D [ID 12]:
+              position: (12.01, 31.65)
+              rotation: 0
+              linearVelocity: (0.00, 0.00)
+              linearVelocityX: 0
+              linearVelocityY: 0
+              angularVelocity: 0
+              useAutoMass: False
+              mass: 1
+              sharedMaterial: [null]
+              centerOfMass: (0.00, 0.00)
+              worldCenterOfMass: (12.01, 31.65)
+              inertia: 1
+              linearDamping: 0.5
+              angularDamping: 1
+              gravityScale: 1
+              bodyType: Dynamic
+              useFullKinematicContacts: False
+              freezeRotation: False
+              constraints: None
+              simulated: True
+              interpolation: None
+              sleepMode: StartAsleep
+              collisionDetectionMode: Discrete
+              attachedColliderCount: 0
+              totalForce: (0.00, 0.00)
+              totalTorque: 0
+              excludeLayers:
+                value: 0
+              includeLayers:
+                value: 0
+              localToWorldMatrix:
+                    1.000000	    0.000000	    0.000000	   12.010000
+                    0.000000	    1.000000	    0.000000	   31.645670
+                    0.000000	    0.000000	    1.000000	    0.000000
+                    0.000000	    0.000000	    0.000000	    1.000000
+            2 --- HingeJoint2D:
+              useMotor: False
+              useLimits: True
+              useConnectedAnchor: True
+              motor:
+                motorSpeed: 0
+                maxMotorTorque: 10000
+              limits:
+                min: -50
+                max: 50
+              limitState: Inactive
+              referenceAngle: 0
+              jointAngle: 0
+              jointSpeed: 0
+              anchor: (0.00, 0.00)
+              connectedAnchor: (0.00, 2.60)
+              autoConfigureConnectedAnchor: False
+              attachedRigidbody [REF 12]: Rigidbody2D
+              connectedBody [REF 13]: Rigidbody2D
+              enableCollision: False
+              breakForce: Infinity
+              breakTorque: Infinity
+              breakAction: Destroy
+              reactionForce: (0.00, 0.00)
+              reactionTorque: 0
+              enabled: True
+              isActiveAndEnabled: True
+          Children: [empty]
+    1 ===== GameObject - Pod:
+      layer: 19
+      activeSelf: True
+      activeInHierarchy: True
+      isStatic: False
+      tag: Untagged
+      scene: Wisp_02
+      hideFlags: None
+      Components:
+        0 --- Transform:
+          position: (12.01, 26.05, 0.01)
+          localPosition: (0.00, 0.00, 0.00)
+          rotation: (0.00, 0.00, 0.00)
+          localRotation: (0.00, 0.00, 0.00)
+          localScale: (1.00, 1.00, 1.00)
+          childCount: 4
+        1 --- CircleCollider2D:
+          radius: 0.7507923
+          density: 1
+          isTrigger: True
+          usedByEffector: False
+          compositeOperation: None
+          compositeOrder: 0
+          composite: [null]
+          offset: (0.00, -0.16)
+          attachedRigidbody [REF 2]: Rigidbody2D
+          localToWorldMatrix:
+                1.000000	    0.000000	    0.000000	   12.010000
+                0.000000	    1.000000	    0.000000	   26.050000
+                0.000000	    0.000000	    1.000000	    0.000000
+                0.000000	    0.000000	    0.000000	    1.000000
+          shapeCount: 1
+          bounds: Center: (12.01, 25.89, 0.01), Extents: (0.75, 0.75, 0.00)
+          errorState: None
+          compositeCapable: True
+          sharedMaterial: [null]
+          layerOverridePriority: 0
+          excludeLayers:
+            value: 0
+          includeLayers:
+            value: 0
+          forceSendLayers:
+            value: -1
+          forceReceiveLayers:
+            value: -1
+          contactCaptureLayers:
+            value: -1
+          callbackLayers:
+            value: -1
+          friction: 0
+          bounciness: 0
+          frictionCombine: Mean
+          bounceCombine: Maximum
+          enabled: True
+          isActiveAndEnabled: True
+        2 --- NonBouncer:
+          active: True
+        3 --- BouncePod:
+          deactivateAnim: 
+          activateAnim: 
+          reactivateAnim: 
+          activePt: [null]
+          pulseFadeChild: [null]
+          endTickPt: [null]
+          tickFadeParent: [null]
+          deactivateWarningJitter: [null]
+          disableReposition: False
+          bounceAnim: Wound
+          hitAnim: Hit
+          hookAnim: 
+          ringAnim: 
+          hitInertTime: 0
+          inertRecoverAnim: 
+          hitsToBreak: 0
+          breakAnim: 
+          impactShake:
+            camera: Main Camera [CameraManagerReference] [no auto-fields]
+            profile:
+              type: Shake
+              decay:
+                keys:
+                  0:
+                    time: 0
+                    value: 1
+                    inTangent: 0
+                    outTangent: 0
+                    inWeight: 0.3333333
+                    outWeight: 0.3333333
+                    weightedMode: None
+                  1:
+                    time: 1
+                    value: 0
+                    inTangent: -2.213341
+                    outTangent: -2.213341
+                    inWeight: 0.3333333
+                    outWeight: 0.3333333
+                    weightedMode: None
+                length: 2
+                preWrapMode: ClampForever
+                postWrapMode: ClampForever
+              decayVibrations: False
+              duration: 0.2
+              endAfterDuration: False
+              magnitude: 0.2
+              freezeFrames: 4
+              swayX:
+                keys [ID 14]: [empty Keyframe[]]
+                length: 0
+                preWrapMode: ClampForever
+                postWrapMode: ClampForever
+              swayY:
+                keys [REF 14]: [empty Keyframe[]]
+                length: 0
+                preWrapMode: ClampForever
+                postWrapMode: ClampForever
+              useRandomShake: False
+              worldForceOnStart: Small
+              vibration:
+                lowFidelityVibration: None
+                highFidelityVibration: enemy_kill_shake_new [TextAsset] [no auto-fields]
+                gamepadVibration:
+                  smallMotor:
+                    keys:
+                      0:
+                        time: 0
+                        value: 0.9626312
+                        inTangent: 0
+                        outTangent: 0
+                        inWeight: 0.3333333
+                        outWeight: 0.3333333
+                        weightedMode: None
+                      1:
+                        time: 0.03632365
+                        value: 1
+                        inTangent: 0
+                        outTangent: 0
+                        inWeight: 0.3333333
+                        outWeight: 0.3333333
+                        weightedMode: None
+                      2:
+                        time: 0.2
+                        value: 0
+                        inTangent: 0
+                        outTangent: 0
+                        inWeight: 0.3333333
+                        outWeight: 0.3333333
+                        weightedMode: None
+                    length: 3
+                    preWrapMode: ClampForever
+                    postWrapMode: ClampForever
+                  largeMotor:
+                    keys:
+                      0:
+                        time: 0
+                        value: 0.5
+                        inTangent: 0
+                        outTangent: 0
+                        inWeight: 0.3333333
+                        outWeight: 0.3333333
+                        weightedMode: None
+                      1:
+                        time: 0.1
+                        value: 0
+                        inTangent: 0
+                        outTangent: 0
+                        inWeight: 0.3333333
+                        outWeight: 0.3333333
+                        weightedMode: None
+                    length: 2
+                    preWrapMode: ClampForever
+                    postWrapMode: ClampForever
+                  playbackRate: 2
+                ps5Vibration:
+                  vibrationClip: enemy_kill_shake_new_vibration [AudioClip] [no auto-fields]
+                  audioClipSource:
+                    guid: 2cf991366b7bde4499f2a03c0f4b0ecf
+                  preventOverride: False
+                strength:
+                  IsEnabled: False
+                  Value: 0
+            doFreeze: False
+            vibrate: True
+          impactEffectPrefab: Strike Nail R [GameObject]
+          bounceSpawnPrefab: [null]
+          tk2dAnimator [REF 15]: Sprite [tk2dSpriteAnimator]
+          mecanimAnimator: [null]
+          bounceSounds:
+            Clips:
+              0: red_bounce_bloom [AudioClip] [no auto-fields]
+            PitchMin: 0.95
+            PitchMax: 1.05
+            Volume: 1
+            vibrations: [empty VibrationDataAsset[]]
+          harpoonHook [REF 16]: Pod [HarpoonHook]
+          ignoreHitWhileHooked: False
+          onInertHit:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          onBounceHit:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          onRecover:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          onBreak:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          onAppear:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          onEndWarning:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          onEnd:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          bounceReactBody [REF 2]: Rigidbody2D
+          bounceReactVelocity: (-10.00, 20.00)
+          hitReactVelocity: (5.00, 8.00)
+          branchIndex: 0
+          startActive: True
+          activateDelay: 0
+        4 --- Rigidbody2D [ID 2]:
+          position: (12.01, 26.05)
+          rotation: 0
+          linearVelocity: (0.00, 0.00)
+          linearVelocityX: 0
+          linearVelocityY: 0
+          angularVelocity: 0
+          useAutoMass: False
+          mass: 15
+          sharedMaterial: [null]
+          centerOfMass: (0.00, -0.18)
+          worldCenterOfMass: (12.01, 25.87)
+          inertia: 1.974958
+          linearDamping: 2
+          angularDamping: 5
+          gravityScale: 1
+          bodyType: Dynamic
+          useFullKinematicContacts: False
+          freezeRotation: False
+          constraints: None
+          simulated: True
+          interpolation: None
+          sleepMode: StartAwake
+          collisionDetectionMode: Discrete
+          attachedColliderCount: 3
+          totalForce: (0.00, 0.00)
+          totalTorque: 0
+          excludeLayers:
+            value: 0
+          includeLayers:
+            value: 0
+          localToWorldMatrix:
+                1.000000	    0.000000	    0.000000	   12.010000
+                0.000000	    1.000000	    0.000000	   26.050000
+                0.000000	    0.000000	    1.000000	    0.000000
+                0.000000	    0.000000	    0.000000	    1.000000
+        5 --- HarpoonHook [ID 16]:
+          OnHookStart:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          OnHookEnd:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+          OnHookCancel:
+            m_PersistentCalls:
+              m_Calls: [empty List<PersistentCall>]
+        6 --- EventRegister:
+          subscribedEvent: HERO DAMAGED
+          targetFsm: [null]
+          setFsmBool: [null]
+          setFsmBoolValue: False
+          enableFsmBeforeSend: False
+          aliasEventMode: None
+          aliasEvent: [null]
+      Children:
+        0 ===== GameObject - Sprite:
+          layer: 19
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform:
+              position: (12.01, 26.05, 0.01)
+              localPosition: (0.00, 0.00, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (0.80, 0.80, 1.00)
+              childCount: 0
+            1 --- MeshFilter:
+              sharedMesh:  [Mesh] [no auto-fields]
+              mesh:  Instance [Mesh] [no auto-fields]
+            2 --- MeshRenderer [ID 4]:
+              additionalVertexStreams: [null]
+              enlightenVertexStream: [null]
+              subMeshStartIndex: 0
+              bounds: Center: (12.02, 25.96, 0.01), Extents: (0.58, 0.81, 0.00)
+              localBounds: Center: (0.02, -0.11, 0.00), Extents: (0.72, 1.02, 0.00)
+              enabled: True
+              isVisible: False
+              shadowCastingMode: On
+              receiveShadows: True
+              forceRenderingOff: False
+              staticShadowCaster: False
+              motionVectorGenerationMode: Object
+              lightProbeUsage: BlendProbes
+              reflectionProbeUsage: BlendProbes
+              renderingLayerMask: 1
+              rendererPriority: 0
+              rayTracingMode: DynamicTransform
+              rayTracingAccelerationStructureBuildFlags: PreferFastTrace
+              rayTracingAccelerationStructureBuildFlagsOverride: False
+              sortingLayerName: Default
+              sortingLayerID: 0
+              sortingOrder: 0
+              isLOD0: True
+              allowOcclusionWhenDynamic: True
+              isPartOfStaticBatch: False
+              worldToLocalMatrix:
+                    1.250000	    0.000000	    0.000000	  -15.012500
+                    0.000000	    1.250000	    0.000000	  -32.562500
+                    0.000000	    0.000000	    1.000000	   -0.009124
+                    0.000000	    0.000000	    0.000000	    1.000000
+              localToWorldMatrix:
+                    0.800000	    0.000000	    0.000000	   12.010000
+                    0.000000	    0.800000	    0.000000	   26.050000
+                    0.000000	    0.000000	    1.000000	    0.009124
+                    0.000000	    0.000000	    0.000000	    1.000000
+              lightProbeProxyVolumeOverride: [null]
+              probeAnchor: [null]
+              lightmapIndex: -1
+              realtimeLightmapIndex: -1
+              lightmapScaleOffset: (1.00, 1.00, 0.00, 0.00)
+              realtimeLightmapScaleOffset: (1.00, 1.00, 0.00, 0.00)
+              materials:
+                0 [ID 17]: atlas0 material (Instance) [Material] [no auto-fields]
+              material [REF 17]: atlas0 material (Instance) [Material] [no auto-fields]
+              sharedMaterial [REF 17]: atlas0 material (Instance) [Material] [no auto-fields]
+              sharedMaterials:
+                0 [REF 17]: atlas0 material (Instance) [Material] [no auto-fields]
+              LODGroup: [null]
+            3 --- tk2dSprite:
+              collection: Wisp Bounce Pod Cln [tk2dSpriteCollectionData]
+              _color: RGBA(1.000, 1.000, 1.000, 1.000)
+              _scale: (1.00, 1.00, 1.00)
+              _spriteId: 0
+              boxCollider2D: [null]
+              polygonCollider2D: [empty List<PolygonCollider2D>]
+              edgeCollider2D: [empty List<EdgeCollider2D>]
+              boxCollider: [null]
+              meshCollider: [null]
+              meshColliderPositions: [empty Vector3[]]
+              meshColliderMesh: [null]
+              renderLayer: 0
+            4 --- tk2dSpriteAnimator [ID 15]:
+              spriteOverride: [null]
+              library: Wisp Bounce Pod Anim [tk2dSpriteAnimation]
+              defaultClipId: 0
+              isRealtime: False
+              playAutomatically: True
+              playAutomaticallyOnEnable: False
+              AnimationCompleted: [null]
+              AnimationEventTriggered: [null]
+              FrameChanged: [null]
+            5 --- RandomScale:
+              minScale: 0.8
+              maxScale: 0.95
+              randomlyFlipX: False
+              scaleOnEnable: False
+            6 --- VisibilityObject:
+              renderer [REF 4]: MeshRenderer
+              parentMode: Manual
+          Children: [empty]
+        1 ===== GameObject - Hero Y:
+          layer: 19
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform:
+              position: (12.01, 27.96, 0.01)
+              localPosition: (0.00, 1.91, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (1.00, 1.00, 1.00)
+              childCount: 0
+          Children: [empty]
+        2 ===== GameObject - Physical Push React:
+          layer: 30
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform:
+              position: (12.01, 26.05, 0.01)
+              localPosition: (0.00, 0.00, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (1.00, 1.00, 1.00)
+              childCount: 0
+            1 --- CircleCollider2D:
+              radius: 0.5549403
+              density: 1
+              isTrigger: False
+              usedByEffector: False
+              compositeOperation: None
+              compositeOrder: 0
+              composite: [null]
+              offset: (0.00, -0.14)
+              attachedRigidbody [REF 2]: Rigidbody2D
+              localToWorldMatrix:
+                    1.000000	    0.000000	    0.000000	   12.010000
+                    0.000000	    1.000000	    0.000000	   26.050000
+                    0.000000	    0.000000	    1.000000	    0.000000
+                    0.000000	    0.000000	    0.000000	    1.000000
+              shapeCount: 1
+              bounds: Center: (12.01, 25.91, 0.01), Extents: (0.55, 0.55, 0.00)
+              errorState: None
+              compositeCapable: True
+              sharedMaterial: [null]
+              layerOverridePriority: 0
+              excludeLayers:
+                value: 0
+              includeLayers:
+                value: 0
+              forceSendLayers:
+                value: -1
+              forceReceiveLayers:
+                value: -1
+              contactCaptureLayers:
+                value: -1
+              callbackLayers:
+                value: -1
+              friction: 0
+              bounciness: 0
+              frictionCombine: Mean
+              bounceCombine: Maximum
+              enabled: True
+              isActiveAndEnabled: True
+            2 --- ChainLinkInteraction:
+              Chain [REF 1]: Wisp Bounce Pod(Clone) [ChainPushReaction]
+              destroyCancellationToken: [unhandled type CancellationToken]
+              useGUILayout: True
+              didStart: False
+              didAwake: True
+              enabled: True
+              isActiveAndEnabled: True
+          Children: [empty]
+        3 ===== GameObject - Terrain Detector:
+          layer: 14
+          activeSelf: True
+          activeInHierarchy: True
+          isStatic: False
+          tag: Untagged
+          scene: Wisp_02
+          hideFlags: None
+          Components:
+            0 --- Transform:
+              position: (12.01, 26.05, 0.01)
+              localPosition: (0.00, 0.00, 0.00)
+              rotation: (0.00, 0.00, 0.00)
+              localRotation: (0.00, 0.00, 0.00)
+              localScale: (1.00, 1.00, 1.00)
+              childCount: 0
+            1 --- CircleCollider2D:
+              radius: 0.4
+              density: 1
+              isTrigger: False
+              usedByEffector: False
+              compositeOperation: None
+              compositeOrder: 0
+              composite: [null]
+              offset: (0.00, -0.26)
+              attachedRigidbody [REF 2]: Rigidbody2D
+              localToWorldMatrix:
+                    1.000000	    0.000000	    0.000000	   12.010000
+                    0.000000	    1.000000	    0.000000	   26.050000
+                    0.000000	    0.000000	    1.000000	    0.000000
+                    0.000000	    0.000000	    0.000000	    1.000000
+              shapeCount: 1
+              bounds: Center: (12.01, 25.79, 0.01), Extents: (0.40, 0.40, 0.00)
+              errorState: None
+              compositeCapable: True
+              sharedMaterial: [null]
+              layerOverridePriority: 0
+              excludeLayers:
+                value: 0
+              includeLayers:
+                value: 0
+              forceSendLayers:
+                value: -1
+              forceReceiveLayers:
+                value: -1
+              contactCaptureLayers:
+                value: -1
+              callbackLayers:
+                value: -1
+              friction: 0
+              bounciness: 0
+              frictionCombine: Mean
+              bounceCombine: Maximum
+              enabled: True
+              isActiveAndEnabled: True
+          Children: [empty]
